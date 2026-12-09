@@ -71,9 +71,24 @@
           ]
         }
       ],
-      "reductions": [],
-      "status": "OPEN",
-      "owner": null
+      "reductions": [
+        {
+          "decl": "T1Goldbach.Proofs.M1_reduce",
+          "children": [
+            "T1Goldbach.Subproblems.M1_CountPosImpliesDecompProp",
+            "T1Goldbach.Subproblems.M1_DecompImpliesCountPosProp"
+          ]
+        },
+        {
+          "decl": "T1Goldbach.Proofs.m1_reduce",
+          "children": [
+            "T1Goldbach.Subproblems.M1_CountPosImpliesDecompProp",
+            "T1Goldbach.Subproblems.M1_DecompImpliesCountPosProp"
+          ]
+        }
+      ],
+      "status": "DONE",
+      "owner": "jgwy"
     },
     {
       "id": "M2",
