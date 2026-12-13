@@ -125,7 +125,15 @@
           ]
         }
       ],
-      "reductions": [],
+      "reductions": [
+        {
+          "decl": "T1Goldbach.Proofs.M3_reduce",
+          "children": [
+            "T1Goldbach.Subproblems.M3_BoundedGoldbach_4_500Prop",
+            "T1Goldbach.Subproblems.M3_BoundedGoldbach_502_1000Prop"
+          ]
+        }
+      ],
       "status": "OPEN",
       "owner": null
     },
@@ -179,7 +187,15 @@
           ]
         }
       ],
-      "reductions": [],
+      "reductions": [
+        {
+          "decl": "T1Goldbach.Proofs.M5_reduce",
+          "children": [
+            "T1Goldbach.M3_BoundedGoldbach1000Prop",
+            "T1Goldbach.Subproblems.M5_GoldbachAbove1000Prop"
+          ]
+        }
+      ],
       "status": "OPEN",
       "owner": null
     }
